@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "emailers-7db37"
+  },
+  "targets": {
+    "emailers-7db37": {
+      "hosting": {
+        "icpas": ["emailer-icpas"],
+        "boomer2": ["emailer-boomer2"]
+      }
+    }
+  }
+}
+

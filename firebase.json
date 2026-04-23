@@ -9,6 +9,11 @@
       "target": "boomer2",
       "public": ".",
       "ignore": ["firebase.json", "**/.*"]
+    },
+    {
+      "target": "ascpa",
+      "public": ".",
+      "ignore": ["firebase.json", "**/.*"]
     }
   ]
 }

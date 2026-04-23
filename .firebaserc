@@ -6,7 +6,8 @@
     "emailers-7db37": {
       "hosting": {
         "icpas": ["emailer-icpas"],
-        "boomer2": ["emailer-boomer2"]
+        "boomer2": ["emailer-boomer2"],
+        "ascpa": ["emailer-ascpa"]
       }
     }
   }
